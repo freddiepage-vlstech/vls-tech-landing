@@ -132,6 +132,15 @@
   .status { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; font-size: .9rem; color: var(--muted); }
   .status .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--sky); box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.2); }
   .card h3 + ul, .card h3 + p { margin-top: 14px; }
+  .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 32px; }
+  @media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
+  .card .tagline { color: var(--white); font-weight: 600; }
+  .grid2 .card li { margin-bottom: 10px; }
+  .grid2 .card li:last-child { margin-bottom: 0; }
+  .cta-band { margin-top: 24px; flex-direction: row; align-items: center; justify-content: space-between; gap: 28px; }
+  .cta-band p { margin: 8px 0 0; max-width: 62ch; color: var(--muted); }
+  .cta-band .btn { flex-shrink: 0; }
+  @media (max-width: 760px) { .cta-band { flex-direction: column; align-items: flex-start; } }
 
   /* Draft placeholders: every one must be replaced before publishing */
   mark.ph { background: rgba(251, 191, 36, 0.16); color: #FCD34D; border: 1px dashed rgba(251, 191, 36, 0.6); border-radius: 4px; padding: 0 4px; }
@@ -196,9 +205,10 @@
         <p>VeriStep's AI interviewer talks with staff at every level, by voice or text, from a simple invite link. It keeps each statement as evidence, flags where accounts disagree, and builds a business ontology: a model of your terms, roles, steps, systems, rules and the places work waits, with every fact linked to the words behind it.</p>
       </div>
     </div>
-    <div class="grid3" style="margin-top:32px">
+    <div class="grid2">
       <div class="card">
         <h3>What you get</h3>
+        <p class="tagline">Every finding traced to the words behind it.</p>
         <ul>
           <li>AI interviews that walk each process end to end, exceptions included</li>
           <li>Conflicting accounts kept side by side, never averaged away</li>
@@ -210,7 +220,7 @@
       </div>
       <div class="card">
         <h3>AI-native architecture</h3>
-        <p>AI does the listening. Code does the math.</p>
+        <p class="tagline">AI does the listening. Code does the math.</p>
         <ul>
           <li>AI interviews follow a phased design: anchor the process, walk the main path, then dig into exceptions and timings</li>
           <li>The model only proposes facts; code is designed to check each one against your agreed terms and rules before it enters the knowledge graph, and every quote must match the transcript exactly</li>
@@ -218,13 +228,13 @@
           <li>Designed on open standards (SKOS, OWL, PROV-O, SHACL), so the model is yours and loads into standard graph tools</li>
         </ul>
       </div>
-      <div class="card">
+    </div>
+    <div class="card cta-band">
+      <div>
         <h3>See it on your process</h3>
         <p>Have a process that everyone describes differently? Tell us about it and we'll show you how VeriStep would map it, and what an AI agent would need to know before touching it.</p>
-        <div class="btns" style="margin-top:auto;padding-top:20px">
-          <a class="btn primary" href="#contact">Get in touch</a>
-        </div>
       </div>
+      <a class="btn primary" href="#contact">Get in touch</a>
     </div>
   </div>
 </section>
