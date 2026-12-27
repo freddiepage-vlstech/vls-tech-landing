@@ -44,6 +44,24 @@
             "value": "public, max-age=86400"
           }
         ]
+      },
+      {
+        "source": "/durion-25fzav/**",
+        "headers": [
+          {
+            "key": "X-Robots-Tag",
+            "value": "noindex, nofollow"
+          }
+        ]
+      },
+      {
+        "source": "/durion-25fzav",
+        "headers": [
+          {
+            "key": "X-Robots-Tag",
+            "value": "noindex, nofollow"
+          }
+        ]
       }
     ]
   }
